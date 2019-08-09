@@ -1,6 +1,4 @@
-## **Tutorials and Courses Repository**
-
-This repository contains course files, tutorials, and books on machine learning and artificial intelligence.
+This wiki-repository contains course files, tutorials, and books on machine learning and artificial intelligence.
 
 **Content**
 1. referring to [Data Science Academy](https://www.datascienceacademy.com.br) courses
