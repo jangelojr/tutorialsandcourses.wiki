@@ -15,3 +15,4 @@ This wiki-repository contains course files, tutorials, and books on machine lear
 3. miscellaneous course files from [EDx](https://www.edx.org)
 4. [Data Visualization - 9° PyData/Brasília](https://github.com/jangelojr/tutorialsandcourses/tree/master/Pydata%20-%20Visutalização%20de%20Dados)
 5. [Scikit-learn Tutorial from Jake VanderPlas](https://github.com/jangelojr/tutorialsandcourses/tree/master/Tutor%20-%20SKLearn)
+6. [Kaggle Data Visualization](https://github.com/jangelojr/tutorialsandcourses/tree/master/Kaggle%20Data%20Visualization)
